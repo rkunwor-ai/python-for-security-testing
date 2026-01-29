@@ -1,0 +1,21 @@
+# Environment
+venv/
+.env
+.env.example
+
+# Results
+results/
+*.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
