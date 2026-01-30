@@ -1,8 +1,22 @@
 # **This is a 3-Days Fast-Track Python Training for AI Red Teaming & Pentesting**
 
 ---
+```bash
+```
 
 ## **DAY 1: Python Essentials for Security**
+
+# Create the python virtual environment
+
+```bash
+
+    python -m venv venv
+    source venv/bin/activate
+
+    # Or following for Powershell
+    .\venv\Scripts\Activate.ps1
+
+```
 
 ### **Hour 1: Setup & Basics**
 
